@@ -1,0 +1,78 @@
+[
+    {
+      "title": "The Trinity Test",
+      "date": "July 16, 1945",
+      "description": "In New Mexico, scientists from the Manhattan Project detonated the first nuclear weapon. The nuclear age had begun.",
+      "stat": "Nuclear weapons before this test: 0",
+      "image": "https://www.nps.gov/common/uploads/cropped_image/primary/851F8DC3-E107-F862-976C335A500A35FF.jpg?width=1600&quality=90&mode=crop",
+      "link": "https://www.nps.gov/places/000/trinity-site.htm"
+    },
+    {
+      "title": "Hiroshima & Nagasaki",
+      "date": "August 6 & 9, 1945",
+      "description": "The United States dropped atomic bombs on two Japanese cities, killings tens of thousands of people instantly. They are still the only nuclear weapons used in war.",
+      "stat": "US stockpile at the end of 1945: 2",
+      "image": "https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_2,w_1920,h_960,g_auto/dpr_auto/f_auto/q_auto:eco/v1/bombing-of-hiroshima-and-nagasaki-gettyimages-636132302?_a=BAVMn6E80",
+      "link": "https://www.history.com/articles/bombing-of-hiroshima-and-nagasaki"
+    },
+    {
+      "title": "The Soviets Get the Bomb",
+      "date": "August 29, 1949",
+      "description": "The Soviet Union tested its first atomic bomb years earlier than American intelligence expected, ending the US monopoly and starting the arms race.",
+      "stat": "1949 stockpiles: US 170 · USSR 1",
+      "image": "https://www.pbs.org/wgbh/americanexperience/media/filer_public_thumbnails/filer_public/a9/e6/a9e6d745-abec-4304-8511-f8b85afc7d9b/superbomb-siviet-test-atomic-bomb-soviet-joe-1-west-semipalatinsk-test-aug-29-1949.jpg__1000x681_q85_crop_subsampling-2.jpg",
+      "link": "https://www.pbs.org/wgbh/americanexperience/features/bomb-soviet-tests/"
+    },
+    {
+      "title": "The First Hydrogen Bomb",
+      "date": "November 1, 1952",
+      "description": "The US tested \"Ivy Mike,\" a nuclear bomb hundreds of times more powerful than the Hiroshima bomb. It erased an entire island in the Pacific.",
+      "stat": "1952 stockpiles: US 841 · USSR 50",
+      "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0b5ba113e65c8d97/69886f2ccf40a81796c4073e/1101540412_400.jpg?branch=production&width=1440&quality=75&auto=webp&crop=3:2",
+      "link": "https://time.com/4096424/ivy-mike-history/"
+    },
+    {
+      "title": "The Cuban Missile Crisis",
+      "date": "October 16-28, 1962",
+      "description": "For thirteen days, the discovery of Soviet missiles in Cuba brought the superpowers closer to nuclear war than ever before. The US held a lead of nearly eight to one.",
+      "stat": "1962 stockpiles: US 25,540 · USSR 3,346",
+      "image": "https://www.jfklibrary.org/sites/default/files/styles/banner_image_small_2x/public/2026-12/CMC%20PX66-20_13%20banner.jpg?h=fe574480&itok=DR97TQ4r",
+      "link": "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/cuban-missile-crisis"
+    },
+    {
+      "title": "The Peak and Reykjavik",
+      "date": "October 1986",
+      "description": "The world's nuclear stockpile hit its all-time high. That October, Reagan and Gorbachev met in ICeland and came close to agreeing to eliminate nuclear weapons entirely.",
+      "stat": "1986 world total: 70,374 warheads",
+      "image": "https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_2,w_1920,h_960,g_auto/dpr_auto/f_auto/q_auto:eco/v1/GettyImages-2272916994_kec5xf?_a=BAVMn6E80",
+      "link": "https://www.history.com/articles/reykjavik-summit-nuclear-deal"
+    },
+    {
+      "title": "The INF Treaty",
+      "date": "December 8, 1987",
+      "description": "Reagan and Gorbachev signed the first treaty to eliminate an class of nuclear missiles. The decline of the world's arsenals was about to begin.",
+      "stat": "1987 stockpiles: US 23,575 · USSR 38,107",
+      "image": "https://cdn.britannica.com/13/129113-050-6A585BE6/Pres-Mikhail-Gorbachev-Ronald-Reagan-Soviet-INF-December-8-1987.jpg?w=300",
+      "link": "https://www.britannica.com/topic/arms-control"
+    },
+    {
+      "title": "START I and the Soviet Collapse",
+      "date": "July-December, 1991",
+      "description": "The superpowers agreed to deep cuts in strategic weapons. Five months later, the Soviet Union collapsed and both arsenals shrank faster than ever.",
+      "stat": "1991 stockpiles: US 19,008 · USSR 29,154",
+      "image": "https://www.armscontrol.org/sites/default/files/images/Factsheets/George_Bush_and_Mikhail_Gorbachev_sign_the_START_1991.jpg",
+      "link": "https://www.armscontrol.org/factsheets/start-i-glance"
+    },
+    {
+        "title": "A New Arms Race?",
+        "date": "2020-2026",
+        "description": "The world now had about 12,00 warheads, down 83% from the peak. But arms-control treaties have lapsed, and China's arsenal has nearly doubled in six years.",
+        "stat": "China: 350 (2020) -> 620 (2026)",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtK53mTsBD0ie08QGUss3S777pC5xiz11Qaxf0hKV1mA&s=10",
+        "link": "https://www.armscontrol.org/factsheets/arms-control-and-proliferation-profile-china"
+      }
+  ]
+  
+
+
+  
