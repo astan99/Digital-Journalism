@@ -48,7 +48,7 @@ function initializeScrollTrigger() {
         scrollTrigger: {
             trigger: timelineContainer,
             start: "top top",
-            end: () => "+=" + (timeline.scrollWidth - window.innerWidth),
+            end: () => "+=" + (timeline.scrollWidth - window.innerWidth) * 0.6,
             scrub: true,
             pin: true,
         },
